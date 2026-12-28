@@ -1,18 +1,22 @@
 ## AnarDocs 👋
 
-[Zine2Screen](https://github.com/AnarDocs/Zine2Screen) - Convert PDF Printable Zines to Screen Readable Images / PDF
+Anarchist writing, zines and reference material: tools for reading and printing them, plus backups and mirrors so they stay available.
 
-Other repositories are backup forks or mirrors of various sites, zines and info.
+### Tools
 
-[Libertarian Socialist Wiki](https://github.com/AnarDocs/LibSocWiki/blob/main/pages/Libertarian_Socialist_Wiki.md)
+- [Zine2Screen](https://github.com/AnarDocs/Zine2Screen) - Convert printable PDF zines to screen-readable images / one-page PDFs (Shell, GPL-3.0)
+- [anarres_name_generator](https://github.com/AnarDocs/anarres_name_generator) - JavaScript Anarres name generator from *The Dispossessed* by Ursula K. Le Guin (based on the Ruby version)
 
-<!--
+### Booklets and zines
 
-**Here are some ideas to get you started:**
+- [AnarDistro](https://github.com/AnarDocs/AnarDistro) - Anarchist booklets for printing and reading (CC0)
+- [rechelon_zine_library](https://github.com/AnarDocs/rechelon_zine_library) - A collection of core radical zines
 
-🙋‍♀️ A short introduction - what is your organization all about?
-🌈 Contribution guidelines - how can the community get involved?
-👩‍💻 Useful resources - where can the community find your docs? Is there anything else the community should know?
-🍿 Fun facts - what does your team eat for breakfast?
-🧙 Remember, you can do mighty things with the power of [Markdown](https://docs.github.com/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
--->
+### Wikis, backups and mirrors
+
+- [AnarWiki.Org](https://github.com/AnarDocs/AnarWiki.Org) - Markdown backup of AnarWiki
+- [Libertarian Socialist Wiki](https://github.com/AnarDocs/LibSocWiki/blob/main/pages/Libertarian_Socialist_Wiki.md) - Backup of the Libertarian Socialist Wiki ([LibSocWiki](https://github.com/AnarDocs/LibSocWiki))
+- [Free-Society](https://github.com/AnarDocs/Free-Society) - Markdown backup of the Free Society blog
+- [sproutdistro.com](https://github.com/AnarDocs/sproutdistro.com) - Mirror of the Sprout Distro website
+- [transform-social.org](https://github.com/AnarDocs/transform-social.org) - Archive of <https://transform-social.org> (English content is in `/content/en`)
+- [thebreadbook.org](https://github.com/AnarDocs/thebreadbook.org) - Source for thebreadbook.org
