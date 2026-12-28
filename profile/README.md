@@ -17,7 +17,7 @@ Anarchist writing, zines and reference material: tools for reading and printing 
 
 - [AnarWiki.Org](https://github.com/AnarDocs/AnarWiki.Org) - Markdown backup of AnarWiki
 - [Libertarian Socialist Wiki](https://github.com/AnarDocs/LibSocWiki/blob/main/pages/Libertarian_Socialist_Wiki.md) - Backup of the Libertarian Socialist Wiki ([LibSocWiki](https://github.com/AnarDocs/LibSocWiki))
-- [Free-Society](https://github.com/AnarDocs/Free-Society) - Markdown backup of the Free Society blog
+- [Free-Society](https://github.com/AnarDocs/Free-Society) - Markdown backup of the Free Society blog ([browse the articles](https://anardocs.github.io/Free-Society/))
 - [sproutdistro.com](https://github.com/AnarDocs/sproutdistro.com) - Mirror of the Sprout Distro website
 - [transform-social.org](https://github.com/AnarDocs/transform-social.org) - Archive of <https://transform-social.org> (English content is in `/content/en`)
 - [thebreadbook.org](https://github.com/AnarDocs/thebreadbook.org) - Source for [The Bread Book](https://anardocs.github.io/thebreadbook.org/) site: Kropotkin's *The Conquest of Bread*, downloads and community resources, in English, Spanish, French and Polish
