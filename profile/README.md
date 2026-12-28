@@ -10,6 +10,7 @@ Anarchist writing, zines and reference material: tools for reading and printing 
 ### Booklets and zines
 
 - [AnarDistro](https://github.com/AnarDocs/AnarDistro) - Anarchist booklets for printing and reading (CC0)
+- [radical-zines](https://github.com/AnarDocs/radical-zines)
 - [rechelon_zine_library](https://github.com/AnarDocs/rechelon_zine_library) - A collection of core radical zines
 
 ### Wikis, backups and mirrors
@@ -20,3 +21,10 @@ Anarchist writing, zines and reference material: tools for reading and printing 
 - [sproutdistro.com](https://github.com/AnarDocs/sproutdistro.com) - Mirror of the Sprout Distro website
 - [transform-social.org](https://github.com/AnarDocs/transform-social.org) - Archive of <https://transform-social.org> (English content is in `/content/en`)
 - [thebreadbook.org](https://github.com/AnarDocs/thebreadbook.org) - Source for thebreadbook.org
+
+### Projects of interest
+
+- [awesome-crypto-anarchism](https://github.com/anonutopia/awesome-crypto-anarchism)
+- [ConsensusUX](https://github.com/ConsensusUX/ConsensusUX)
+- [Better Angels wiki](https://github.com/betterangels/better-angels/wiki)
+- [GitHub is Anarchy for Programmers](https://theanarchistlibrary.org/library/steve-klabnik-github-is-anarchy-for-programmers) - Steve Klabnik, The Anarchist Library
